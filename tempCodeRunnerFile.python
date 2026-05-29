@@ -1,0 +1,8 @@
+peso = float(input('Digite o seu peso (kg):'))
+altura_cm = float(input('Digite a sua altura (cm):'))
+
+altura_m = altura_cm / 100
+
+imc = peso / (altura_m * altura_m)
+
+print(f'\nO seu IMC é: {imc:.2f}')
